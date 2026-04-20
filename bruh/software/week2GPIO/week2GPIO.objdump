@@ -1,0 +1,1107 @@
+
+week2GPIO.elf:     file format elf32-littlenios2
+week2GPIO.elf
+architecture: nios2:r1, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000020
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x00000020 memsz 0x00000020 flags r-x
+    LOAD off    0x00001020 vaddr 0x00000020 paddr 0x00000020 align 2**12
+         filesz 0x0000084c memsz 0x0000084c flags r-x
+    LOAD off    0x0000186c vaddr 0x0000086c paddr 0x00000e58 align 2**12
+         filesz 0x000005ec memsz 0x000005ec flags rw-
+    LOAD off    0x00002444 vaddr 0x00001444 paddr 0x00001444 align 2**12
+         filesz 0x00000000 memsz 0x00000010 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .entry        00000020  00000000  00000000  00001000  2**5
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .exceptions   00000000  00000020  00000020  00001e58  2**0
+                  CONTENTS
+  2 .text         0000083c  00000020  00000020  00001020  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  3 .rodata       00000010  0000085c  0000085c  0000185c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .rwdata       000005ec  0000086c  00000e58  0000186c  2**2
+                  CONTENTS, ALLOC, LOAD, DATA, SMALL_DATA
+  5 .bss          00000010  00001444  00001444  00002444  2**2
+                  ALLOC, SMALL_DATA
+  6 .onchip_memory2_0 00000000  00001454  00001454  00001e58  2**0
+                  CONTENTS
+  7 .comment      00000023  00000000  00000000  00001e58  2**0
+                  CONTENTS, READONLY
+  8 .debug_aranges 000002b0  00000000  00000000  00001e80  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_info   000039e0  00000000  00000000  00002130  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_abbrev 0000112f  00000000  00000000  00005b10  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_line   0000120a  00000000  00000000  00006c3f  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_frame  000003e0  00000000  00000000  00007e4c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    00000e60  00000000  00000000  0000822c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .debug_loc    00000430  00000000  00000000  0000908c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 15 .debug_alt_sim_info 00000010  00000000  00000000  000094bc  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 16 .debug_ranges 00000080  00000000  00000000  000094d0  2**3
+                  CONTENTS, READONLY, DEBUGGING
+ 17 .thread_model 00000003  00000000  00000000  0000a63e  2**0
+                  CONTENTS, READONLY
+ 18 .cpu          0000000c  00000000  00000000  0000a641  2**0
+                  CONTENTS, READONLY
+ 19 .qsys         00000001  00000000  00000000  0000a64d  2**0
+                  CONTENTS, READONLY
+ 20 .simulation_enabled 00000001  00000000  00000000  0000a64e  2**0
+                  CONTENTS, READONLY
+ 21 .stderr_dev   00000004  00000000  00000000  0000a64f  2**0
+                  CONTENTS, READONLY
+ 22 .stdin_dev    00000004  00000000  00000000  0000a653  2**0
+                  CONTENTS, READONLY
+ 23 .stdout_dev   00000004  00000000  00000000  0000a657  2**0
+                  CONTENTS, READONLY
+ 24 .sopc_system_name 00000009  00000000  00000000  0000a65b  2**0
+                  CONTENTS, READONLY
+ 25 .quartus_project_dir 0000002a  00000000  00000000  0000a664  2**0
+                  CONTENTS, READONLY
+ 26 .jdi          00003d1b  00000000  00000000  0000a68e  2**0
+                  CONTENTS, READONLY
+ 27 .sopcinfo     0002c233  00000000  00000000  0000e3a9  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+00000000 l    d  .entry	00000000 .entry
+00000020 l    d  .exceptions	00000000 .exceptions
+00000020 l    d  .text	00000000 .text
+0000085c l    d  .rodata	00000000 .rodata
+0000086c l    d  .rwdata	00000000 .rwdata
+00001444 l    d  .bss	00000000 .bss
+00001454 l    d  .onchip_memory2_0	00000000 .onchip_memory2_0
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_alt_sim_info	00000000 .debug_alt_sim_info
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    df *ABS*	00000000 ../week2GPIO_bsp//obj/HAL/src/crt0.o
+00000058 l       .text	00000000 alt_after_alt_main
+00000000 l    df *ABS*	00000000 obj/default/Nprog.o
+00000080 l       .text	00000000 loop
+00000000 l    df *ABS*	00000000 alt_load.c
+00000090 l     F .text	00000068 alt_load_section
+00000000 l    df *ABS*	00000000 alt_main.c
+00000000 l    df *ABS*	00000000 alt_sys_init.c
+00000000 l    df *ABS*	00000000 alt_close.c
+00000234 l     F .text	0000003c alt_get_errno
+00000000 l    df *ABS*	00000000 alt_dcache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_dev.c
+00000368 l     F .text	0000002c alt_dev_null_write
+00000000 l    df *ABS*	00000000 alt_do_ctors.c
+00000000 l    df *ABS*	00000000 alt_do_dtors.c
+00000000 l    df *ABS*	00000000 alt_errno.c
+00000000 l    df *ABS*	00000000 alt_icache_flush_all.c
+00000000 l    df *ABS*	00000000 alt_release_fd.c
+00000000 l    df *ABS*	00000000 altera_nios2_gen2_irq.c
+00000000 l    df *ABS*	00000000 atexit.c
+00000000 l    df *ABS*	00000000 exit.c
+00000000 l    df *ABS*	00000000 impure.c
+00000a14 l     O .rwdata	00000424 impure_data
+00000000 l    df *ABS*	00000000 int_errno.c
+00000000 l    df *ABS*	00000000 __atexit.c
+00000000 l    df *ABS*	00000000 __call_atexit.c
+00000000 l    df *ABS*	00000000 lib2-mul.c
+00000000 l    df *ABS*	00000000 alt_exit.c
+0000017c g     F .text	00000060 alt_main
+00000e58 g       *ABS*	00000000 __flash_rwdata_start
+000004f8 g     F .text	00000024 altera_nios2_gen2_irq_init
+00000000 g     F .entry	0000000c __reset
+00000020 g       *ABS*	00000000 __flash_exceptions_start
+00001450 g     O .bss	00000004 errno
+00001448 g     O .bss	00000004 alt_argv
+00008e38 g       *ABS*	00000000 _gp
+00000894 g     O .rwdata	00000180 alt_fd_list
+0000085c g       *ABS*	00000000 __DTOR_END__
+00000000 g       *ABS*	00000000 __alt_mem_onchip_memory2_0
+00000e48 g     O .rwdata	00000004 alt_max_fd
+00000e50 g     O .rwdata	00000004 _global_impure_ptr
+00001454 g       *ABS*	00000000 __bss_end
+0000086c g     O .rwdata	00000028 alt_dev_null
+00000348 g     F .text	00000020 alt_dcache_flush_all
+00000e58 g       *ABS*	00000000 __ram_rwdata_end
+00000e40 g     O .rwdata	00000008 alt_dev_list
+0000086c g       *ABS*	00000000 __ram_rodata_end
+00001454 g       *ABS*	00000000 end
+0000085c g       *ABS*	00000000 __CTOR_LIST__
+00004000 g       *ABS*	00000000 __alt_stack_pointer
+00000680 g     F .text	00000180 __call_exitprocs
+00000020 g     F .text	0000003c _start
+00000214 g     F .text	00000020 alt_sys_init
+00000568 g     F .text	00000118 __register_exitproc
+00000800 g     F .text	00000028 .hidden __mulsi3
+0000086c g       *ABS*	00000000 __ram_rwdata_start
+0000085c g       *ABS*	00000000 __ram_rodata_start
+00001454 g       *ABS*	00000000 __alt_stack_base
+00001444 g       *ABS*	00000000 __bss_start
+0000005c g       .text	00000000 main
+0000144c g     O .bss	00000004 alt_envp
+00000e4c g     O .rwdata	00000004 alt_errno
+0000085c g       *ABS*	00000000 __CTOR_END__
+0000085c g       *ABS*	00000000 __flash_rodata_start
+0000085c g       *ABS*	00000000 __DTOR_LIST__
+000001dc g     F .text	00000038 alt_irq_init
+00000474 g     F .text	00000084 alt_release_fd
+0000051c g     F .text	00000014 atexit
+00000e54 g     O .rwdata	00000004 _impure_ptr
+00001444 g     O .bss	00000004 alt_argc
+000003f4 g     F .text	00000060 _do_dtors
+00000e38 g     O .rwdata	00000008 alt_fs_list
+00000020 g       *ABS*	00000000 __ram_exceptions_start
+00000e58 g       *ABS*	00000000 _edata
+00001454 g       *ABS*	00000000 _end
+00000020 g       *ABS*	00000000 __ram_exceptions_end
+00000530 g     F .text	00000038 exit
+00004000 g       *ABS*	00000000 __alt_data_end
+00000828 g     F .text	00000034 _exit
+00000454 g     F .text	00000020 alt_icache_flush_all
+00000394 g     F .text	00000060 _do_ctors
+00000270 g     F .text	000000d8 close
+000000f8 g     F .text	00000084 alt_load
+
+
+
+Disassembly of section .entry:
+
+00000000 <__reset>:
+ * Jump to the _start entry point in the .text section if reset code
+ * is allowed or if optimizing for RTL simulation.
+ */
+#if defined(ALT_ALLOW_CODE_AT_RESET) || defined(ALT_SIM_OPTIMIZE)
+    /* Jump to the _start entry point in the .text section. */
+    movhi r1, %hi(_start)
+   0:	00400034 	movhi	at,0
+    ori r1, r1, %lo(_start)
+   4:	08400814 	ori	at,at,32
+    jmp r1
+   8:	0800683a 	jmp	at
+	...
+
+Disassembly of section .text:
+
+00000020 <_start>:
+
+    /*
+     * Now that the caches are initialized, set up the stack pointer and global pointer.
+     * The values provided by the linker are assumed to be correctly aligned.
+     */
+    movhi sp, %hi(__alt_stack_pointer)
+  20:	06c00034 	movhi	sp,0
+    ori sp, sp, %lo(__alt_stack_pointer)
+  24:	ded00014 	ori	sp,sp,16384
+    movhi gp, %hi(_gp)
+  28:	06800034 	movhi	gp,0
+    ori gp, gp, %lo(_gp)
+  2c:	d6a38e14 	ori	gp,gp,36408
+ */
+#ifndef ALT_SIM_OPTIMIZE
+    /* Log that the BSS is about to be cleared. */
+    ALT_LOG_PUTS(alt_log_msg_bss)
+
+    movhi r2, %hi(__bss_start)
+  30:	00800034 	movhi	r2,0
+    ori r2, r2, %lo(__bss_start)
+  34:	10851114 	ori	r2,r2,5188
+
+    movhi r3, %hi(__bss_end)
+  38:	00c00034 	movhi	r3,0
+    ori r3, r3, %lo(__bss_end)
+  3c:	18c51514 	ori	r3,r3,5204
+
+    beq r2, r3, 1f
+  40:	10c00326 	beq	r2,r3,50 <_start+0x30>
+
+0:
+    stw zero, (r2)
+  44:	10000015 	stw	zero,0(r2)
+    addi r2, r2, 4
+  48:	10800104 	addi	r2,r2,4
+    bltu r2, r3, 0b
+  4c:	10fffd36 	bltu	r2,r3,44 <_gp+0xffff720c>
+     * section aren't defined until alt_load() has been called).
+     */
+    mov   et, zero
+#endif
+
+    call alt_load
+  50:	00000f80 	call	f8 <alt_load>
+
+    /* Log that alt_main is about to be called. */
+    ALT_LOG_PUTS(alt_log_msg_alt_main)
+
+    /* Call the C entry point. It should never return. */
+    call alt_main
+  54:	000017c0 	call	17c <alt_main>
+
+00000058 <alt_after_alt_main>:
+
+    /* Wait in infinite loop in case alt_main does return. */
+alt_after_alt_main:
+    br alt_after_alt_main
+  58:	003fff06 	br	58 <_gp+0xffff7220>
+
+0000005c <main>:
+  5c:	00c00034 	movhi	r3,0
+.text
+.global		main
+main:
+movia r3,0x5000 // GPIO base address
+  60:	18d40004 	addi	r3,r3,20480
+  64:	01400034 	movhi	r5,0
+movia r5,0x5010 // LED base address
+  68:	29540404 	addi	r5,r5,20496
+  6c:	01000034 	movhi	r4,0
+movia r4,0xFF // 8 LEDs on
+  70:	21003fc4 	addi	r4,r4,255
+  74:	01800034 	movhi	r6,0
+movia r6,0x01
+  78:	31800044 	addi	r6,r6,1
+stwio r4,0(r5)
+  7c:	29000035 	stwio	r4,0(r5)
+
+00000080 <loop>:
+loop:
+stwio r6,0(r3) // Makes GPIO bit go high
+  80:	19800035 	stwio	r6,0(r3)
+addi r8,r9,0x10
+  84:	4a000404 	addi	r8,r9,16
+stwio r0,0(r3) // Makes GPIO bit go low - r0 register is always zero
+  88:	18000035 	stwio	zero,0(r3)
+br loop
+  8c:	003ffc06 	br	80 <_gp+0xffff7248>
+
+00000090 <alt_load_section>:
+ */
+
+static void ALT_INLINE alt_load_section (alt_u32* from, 
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  90:	defffc04 	addi	sp,sp,-16
+  94:	df000315 	stw	fp,12(sp)
+  98:	df000304 	addi	fp,sp,12
+  9c:	e13ffd15 	stw	r4,-12(fp)
+  a0:	e17ffe15 	stw	r5,-8(fp)
+  a4:	e1bfff15 	stw	r6,-4(fp)
+  if (to != from)
+  a8:	e0fffe17 	ldw	r3,-8(fp)
+  ac:	e0bffd17 	ldw	r2,-12(fp)
+  b0:	18800c26 	beq	r3,r2,e4 <alt_load_section+0x54>
+  {
+    while( to != end )
+  b4:	00000806 	br	d8 <alt_load_section+0x48>
+    {
+      *to++ = *from++;
+  b8:	e0bffe17 	ldw	r2,-8(fp)
+  bc:	10c00104 	addi	r3,r2,4
+  c0:	e0fffe15 	stw	r3,-8(fp)
+  c4:	e0fffd17 	ldw	r3,-12(fp)
+  c8:	19000104 	addi	r4,r3,4
+  cc:	e13ffd15 	stw	r4,-12(fp)
+  d0:	18c00017 	ldw	r3,0(r3)
+  d4:	10c00015 	stw	r3,0(r2)
+                                         alt_u32* to, 
+                                         alt_u32* end)
+{
+  if (to != from)
+  {
+    while( to != end )
+  d8:	e0fffe17 	ldw	r3,-8(fp)
+  dc:	e0bfff17 	ldw	r2,-4(fp)
+  e0:	18bff51e 	bne	r3,r2,b8 <_gp+0xffff7280>
+    {
+      *to++ = *from++;
+    }
+  }
+}
+  e4:	0001883a 	nop
+  e8:	e037883a 	mov	sp,fp
+  ec:	df000017 	ldw	fp,0(sp)
+  f0:	dec00104 	addi	sp,sp,4
+  f4:	f800283a 	ret
+
+000000f8 <alt_load>:
+ * there is no bootloader, so this application is responsible for loading to
+ * RAM any sections that are required.
+ */  
+
+void alt_load (void)
+{
+  f8:	defffe04 	addi	sp,sp,-8
+  fc:	dfc00115 	stw	ra,4(sp)
+ 100:	df000015 	stw	fp,0(sp)
+ 104:	d839883a 	mov	fp,sp
+  /* 
+   * Copy the .rwdata section. 
+   */
+
+  alt_load_section (&__flash_rwdata_start, 
+ 108:	01800034 	movhi	r6,0
+ 10c:	31839604 	addi	r6,r6,3672
+ 110:	01400034 	movhi	r5,0
+ 114:	29421b04 	addi	r5,r5,2156
+ 118:	01000034 	movhi	r4,0
+ 11c:	21039604 	addi	r4,r4,3672
+ 120:	00000900 	call	90 <alt_load_section>
+
+  /*
+   * Copy the exception handler.
+   */
+
+  alt_load_section (&__flash_exceptions_start, 
+ 124:	01800034 	movhi	r6,0
+ 128:	31800804 	addi	r6,r6,32
+ 12c:	01400034 	movhi	r5,0
+ 130:	29400804 	addi	r5,r5,32
+ 134:	01000034 	movhi	r4,0
+ 138:	21000804 	addi	r4,r4,32
+ 13c:	00000900 	call	90 <alt_load_section>
+
+  /*
+   * Copy the .rodata section.
+   */
+
+  alt_load_section (&__flash_rodata_start, 
+ 140:	01800034 	movhi	r6,0
+ 144:	31821b04 	addi	r6,r6,2156
+ 148:	01400034 	movhi	r5,0
+ 14c:	29421704 	addi	r5,r5,2140
+ 150:	01000034 	movhi	r4,0
+ 154:	21021704 	addi	r4,r4,2140
+ 158:	00000900 	call	90 <alt_load_section>
+  
+  /*
+   * Now ensure that the caches are in synch.
+   */
+  
+  alt_dcache_flush_all();
+ 15c:	00003480 	call	348 <alt_dcache_flush_all>
+  alt_icache_flush_all();
+ 160:	00004540 	call	454 <alt_icache_flush_all>
+}
+ 164:	0001883a 	nop
+ 168:	e037883a 	mov	sp,fp
+ 16c:	dfc00117 	ldw	ra,4(sp)
+ 170:	df000017 	ldw	fp,0(sp)
+ 174:	dec00204 	addi	sp,sp,8
+ 178:	f800283a 	ret
+
+0000017c <alt_main>:
+ * devices/filesystems/components in the system; and call the entry point for
+ * the users application, i.e. main().
+ */
+
+void alt_main (void)
+{
+ 17c:	defffd04 	addi	sp,sp,-12
+ 180:	dfc00215 	stw	ra,8(sp)
+ 184:	df000115 	stw	fp,4(sp)
+ 188:	df000104 	addi	fp,sp,4
+#endif
+
+  /* ALT LOG - please see HAL/sys/alt_log_printf.h for details */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Entering alt_main, calling alt_irq_init.\r\n");
+  /* Initialize the interrupt controller. */
+  alt_irq_init (NULL);
+ 18c:	0009883a 	mov	r4,zero
+ 190:	00001dc0 	call	1dc <alt_irq_init>
+
+  /* Initialize the operating system */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done alt_irq_init, calling alt_os_init.\r\n");
+  ALT_OS_INIT();
+ 194:	0001883a 	nop
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Done OS Init, calling alt_sem_create.\r\n");
+  ALT_SEM_CREATE (&alt_fd_list_lock, 1);
+
+  /* Initialize the device drivers/software components. */
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling alt_sys_init.\r\n");
+  alt_sys_init();
+ 198:	00002140 	call	214 <alt_sys_init>
+  /* 
+   * Call the C++ constructors 
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling C++ constructors.\r\n");
+  _do_ctors ();
+ 19c:	00003940 	call	394 <_do_ctors>
+   * redefined as _exit()). This is in the interest of reducing code footprint,
+   * in that the atexit() overhead is removed when it's not needed.
+   */
+
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling atexit.\r\n");
+  atexit (_do_dtors);
+ 1a0:	01000034 	movhi	r4,0
+ 1a4:	2100fd04 	addi	r4,r4,1012
+ 1a8:	000051c0 	call	51c <atexit>
+  ALT_LOG_PRINT_BOOT("[alt_main.c] Calling main.\r\n");
+
+#ifdef ALT_NO_EXIT
+  main (alt_argc, alt_argv, alt_envp);
+#else
+  result = main (alt_argc, alt_argv, alt_envp);
+ 1ac:	d0a18317 	ldw	r2,-31220(gp)
+ 1b0:	d0e18417 	ldw	r3,-31216(gp)
+ 1b4:	d1218517 	ldw	r4,-31212(gp)
+ 1b8:	200d883a 	mov	r6,r4
+ 1bc:	180b883a 	mov	r5,r3
+ 1c0:	1009883a 	mov	r4,r2
+ 1c4:	000005c0 	call	5c <main>
+ 1c8:	e0bfff15 	stw	r2,-4(fp)
+  close(STDOUT_FILENO);
+ 1cc:	01000044 	movi	r4,1
+ 1d0:	00002700 	call	270 <close>
+  exit (result);
+ 1d4:	e13fff17 	ldw	r4,-4(fp)
+ 1d8:	00005300 	call	530 <exit>
+
+000001dc <alt_irq_init>:
+ * The "base" parameter is ignored and only
+ * present for backwards-compatibility.
+ */
+
+void alt_irq_init ( const void* base )
+{
+ 1dc:	defffd04 	addi	sp,sp,-12
+ 1e0:	dfc00215 	stw	ra,8(sp)
+ 1e4:	df000115 	stw	fp,4(sp)
+ 1e8:	df000104 	addi	fp,sp,4
+ 1ec:	e13fff15 	stw	r4,-4(fp)
+    ALTERA_NIOS2_GEN2_IRQ_INIT ( NIOS2_GEN2_0, nios2_gen2_0);
+ 1f0:	00004f80 	call	4f8 <altera_nios2_gen2_irq_init>
+ * alt_irq_cpu_enable_interrupts() enables the CPU to start taking interrupts.
+ */
+static ALT_INLINE void ALT_ALWAYS_INLINE 
+       alt_irq_cpu_enable_interrupts (void)
+{
+    NIOS2_WRITE_STATUS(NIOS2_STATUS_PIE_MSK
+ 1f4:	00800044 	movi	r2,1
+ 1f8:	1001703a 	wrctl	status,r2
+    alt_irq_cpu_enable_interrupts();
+}
+ 1fc:	0001883a 	nop
+ 200:	e037883a 	mov	sp,fp
+ 204:	dfc00117 	ldw	ra,4(sp)
+ 208:	df000017 	ldw	fp,0(sp)
+ 20c:	dec00204 	addi	sp,sp,8
+ 210:	f800283a 	ret
+
+00000214 <alt_sys_init>:
+ * Initialize the non-interrupt controller devices.
+ * Called after alt_irq_init().
+ */
+
+void alt_sys_init( void )
+{
+ 214:	deffff04 	addi	sp,sp,-4
+ 218:	df000015 	stw	fp,0(sp)
+ 21c:	d839883a 	mov	fp,sp
+}
+ 220:	0001883a 	nop
+ 224:	e037883a 	mov	sp,fp
+ 228:	df000017 	ldw	fp,0(sp)
+ 22c:	dec00104 	addi	sp,sp,4
+ 230:	f800283a 	ret
+
+00000234 <alt_get_errno>:
+#undef errno
+
+extern int errno;
+
+static ALT_INLINE int* alt_get_errno(void)
+{
+ 234:	defffe04 	addi	sp,sp,-8
+ 238:	dfc00115 	stw	ra,4(sp)
+ 23c:	df000015 	stw	fp,0(sp)
+ 240:	d839883a 	mov	fp,sp
+  return ((alt_errno) ? alt_errno() : &errno);
+ 244:	d0a00517 	ldw	r2,-32748(gp)
+ 248:	10000326 	beq	r2,zero,258 <alt_get_errno+0x24>
+ 24c:	d0a00517 	ldw	r2,-32748(gp)
+ 250:	103ee83a 	callr	r2
+ 254:	00000106 	br	25c <alt_get_errno+0x28>
+ 258:	d0a18604 	addi	r2,gp,-31208
+}
+ 25c:	e037883a 	mov	sp,fp
+ 260:	dfc00117 	ldw	ra,4(sp)
+ 264:	df000017 	ldw	fp,0(sp)
+ 268:	dec00204 	addi	sp,sp,8
+ 26c:	f800283a 	ret
+
+00000270 <close>:
+ *
+ * ALT_CLOSE is mapped onto the close() system call in alt_syscall.h
+ */
+ 
+int ALT_CLOSE (int fildes)
+{
+ 270:	defffb04 	addi	sp,sp,-20
+ 274:	dfc00415 	stw	ra,16(sp)
+ 278:	df000315 	stw	fp,12(sp)
+ 27c:	df000304 	addi	fp,sp,12
+ 280:	e13fff15 	stw	r4,-4(fp)
+   * A common error case is that when the file descriptor was created, the call
+   * to open() failed resulting in a negative file descriptor. This is trapped
+   * below so that we don't try and process an invalid file descriptor.
+   */
+
+  fd = (fildes < 0) ? NULL : &alt_fd_list[fildes];
+ 284:	e0bfff17 	ldw	r2,-4(fp)
+ 288:	10000816 	blt	r2,zero,2ac <close+0x3c>
+ 28c:	01400304 	movi	r5,12
+ 290:	e13fff17 	ldw	r4,-4(fp)
+ 294:	00008000 	call	800 <__mulsi3>
+ 298:	1007883a 	mov	r3,r2
+ 29c:	00800034 	movhi	r2,0
+ 2a0:	10822504 	addi	r2,r2,2196
+ 2a4:	1885883a 	add	r2,r3,r2
+ 2a8:	00000106 	br	2b0 <close+0x40>
+ 2ac:	0005883a 	mov	r2,zero
+ 2b0:	e0bffd15 	stw	r2,-12(fp)
+
+  if (fd)
+ 2b4:	e0bffd17 	ldw	r2,-12(fp)
+ 2b8:	10001926 	beq	r2,zero,320 <close+0xb0>
+    /*
+     * If the associated file system/device has a close function, call it so 
+     * that any necessary cleanup code can run.
+     */
+
+    rval = (fd->dev->close) ? fd->dev->close(fd) : 0;
+ 2bc:	e0bffd17 	ldw	r2,-12(fp)
+ 2c0:	10800017 	ldw	r2,0(r2)
+ 2c4:	10800417 	ldw	r2,16(r2)
+ 2c8:	10000626 	beq	r2,zero,2e4 <close+0x74>
+ 2cc:	e0bffd17 	ldw	r2,-12(fp)
+ 2d0:	10800017 	ldw	r2,0(r2)
+ 2d4:	10800417 	ldw	r2,16(r2)
+ 2d8:	e13ffd17 	ldw	r4,-12(fp)
+ 2dc:	103ee83a 	callr	r2
+ 2e0:	00000106 	br	2e8 <close+0x78>
+ 2e4:	0005883a 	mov	r2,zero
+ 2e8:	e0bffe15 	stw	r2,-8(fp)
+
+    /* Free the file descriptor structure and return. */
+
+    alt_release_fd (fildes);
+ 2ec:	e13fff17 	ldw	r4,-4(fp)
+ 2f0:	00004740 	call	474 <alt_release_fd>
+    if (rval < 0)
+ 2f4:	e0bffe17 	ldw	r2,-8(fp)
+ 2f8:	1000070e 	bge	r2,zero,318 <close+0xa8>
+    {
+      ALT_ERRNO = -rval;
+ 2fc:	00002340 	call	234 <alt_get_errno>
+ 300:	1007883a 	mov	r3,r2
+ 304:	e0bffe17 	ldw	r2,-8(fp)
+ 308:	0085c83a 	sub	r2,zero,r2
+ 30c:	18800015 	stw	r2,0(r3)
+      return -1;
+ 310:	00bfffc4 	movi	r2,-1
+ 314:	00000706 	br	334 <close+0xc4>
+    }
+    return 0;
+ 318:	0005883a 	mov	r2,zero
+ 31c:	00000506 	br	334 <close+0xc4>
+  }
+  else
+  {
+    ALT_ERRNO = EBADFD;
+ 320:	00002340 	call	234 <alt_get_errno>
+ 324:	1007883a 	mov	r3,r2
+ 328:	00801444 	movi	r2,81
+ 32c:	18800015 	stw	r2,0(r3)
+    return -1;
+ 330:	00bfffc4 	movi	r2,-1
+  }
+}
+ 334:	e037883a 	mov	sp,fp
+ 338:	dfc00117 	ldw	ra,4(sp)
+ 33c:	df000017 	ldw	fp,0(sp)
+ 340:	dec00204 	addi	sp,sp,8
+ 344:	f800283a 	ret
+
+00000348 <alt_dcache_flush_all>:
+/*
+ * alt_dcache_flush_all() is called to flush the entire data cache.
+ */
+
+void alt_dcache_flush_all (void)
+{
+ 348:	deffff04 	addi	sp,sp,-4
+ 34c:	df000015 	stw	fp,0(sp)
+ 350:	d839883a 	mov	fp,sp
+  for (i = (char*) 0; i < (char*) NIOS2_DCACHE_SIZE; i+= NIOS2_DCACHE_LINE_SIZE)
+  { 
+    __asm__ volatile ("flushd (%0)" :: "r" (i));
+  }
+#endif /* NIOS2_DCACHE_SIZE > 0 */
+}
+ 354:	0001883a 	nop
+ 358:	e037883a 	mov	sp,fp
+ 35c:	df000017 	ldw	fp,0(sp)
+ 360:	dec00104 	addi	sp,sp,4
+ 364:	f800283a 	ret
+
+00000368 <alt_dev_null_write>:
+ * by the alt_dev_null device. It simple discards all data passed to it, and
+ * indicates that the data has been successfully transmitted.
+ */
+
+static int alt_dev_null_write (alt_fd* fd, const char* ptr, int len)
+{
+ 368:	defffc04 	addi	sp,sp,-16
+ 36c:	df000315 	stw	fp,12(sp)
+ 370:	df000304 	addi	fp,sp,12
+ 374:	e13ffd15 	stw	r4,-12(fp)
+ 378:	e17ffe15 	stw	r5,-8(fp)
+ 37c:	e1bfff15 	stw	r6,-4(fp)
+  return len;
+ 380:	e0bfff17 	ldw	r2,-4(fp)
+}
+ 384:	e037883a 	mov	sp,fp
+ 388:	df000017 	ldw	fp,0(sp)
+ 38c:	dec00104 	addi	sp,sp,4
+ 390:	f800283a 	ret
+
+00000394 <_do_ctors>:
+/*
+ * Run the C++ static constructors.
+ */
+
+void _do_ctors(void)
+{
+ 394:	defffd04 	addi	sp,sp,-12
+ 398:	dfc00215 	stw	ra,8(sp)
+ 39c:	df000115 	stw	fp,4(sp)
+ 3a0:	df000104 	addi	fp,sp,4
+  constructor* ctor;
+
+  for (ctor = &__CTOR_END__[-1]; ctor >= __CTOR_LIST__; ctor--)
+ 3a4:	00800034 	movhi	r2,0
+ 3a8:	10821604 	addi	r2,r2,2136
+ 3ac:	e0bfff15 	stw	r2,-4(fp)
+ 3b0:	00000606 	br	3cc <_do_ctors+0x38>
+        (*ctor) (); 
+ 3b4:	e0bfff17 	ldw	r2,-4(fp)
+ 3b8:	10800017 	ldw	r2,0(r2)
+ 3bc:	103ee83a 	callr	r2
+
+void _do_ctors(void)
+{
+  constructor* ctor;
+
+  for (ctor = &__CTOR_END__[-1]; ctor >= __CTOR_LIST__; ctor--)
+ 3c0:	e0bfff17 	ldw	r2,-4(fp)
+ 3c4:	10bfff04 	addi	r2,r2,-4
+ 3c8:	e0bfff15 	stw	r2,-4(fp)
+ 3cc:	e0ffff17 	ldw	r3,-4(fp)
+ 3d0:	00800034 	movhi	r2,0
+ 3d4:	10821704 	addi	r2,r2,2140
+ 3d8:	18bff62e 	bgeu	r3,r2,3b4 <_gp+0xffff757c>
+        (*ctor) (); 
+}
+ 3dc:	0001883a 	nop
+ 3e0:	e037883a 	mov	sp,fp
+ 3e4:	dfc00117 	ldw	ra,4(sp)
+ 3e8:	df000017 	ldw	fp,0(sp)
+ 3ec:	dec00204 	addi	sp,sp,8
+ 3f0:	f800283a 	ret
+
+000003f4 <_do_dtors>:
+/*
+ * Run the C++ static destructors.
+ */
+
+void _do_dtors(void)
+{
+ 3f4:	defffd04 	addi	sp,sp,-12
+ 3f8:	dfc00215 	stw	ra,8(sp)
+ 3fc:	df000115 	stw	fp,4(sp)
+ 400:	df000104 	addi	fp,sp,4
+  destructor* dtor;
+
+  for (dtor = &__DTOR_END__[-1]; dtor >= __DTOR_LIST__; dtor--)
+ 404:	00800034 	movhi	r2,0
+ 408:	10821604 	addi	r2,r2,2136
+ 40c:	e0bfff15 	stw	r2,-4(fp)
+ 410:	00000606 	br	42c <_do_dtors+0x38>
+        (*dtor) (); 
+ 414:	e0bfff17 	ldw	r2,-4(fp)
+ 418:	10800017 	ldw	r2,0(r2)
+ 41c:	103ee83a 	callr	r2
+
+void _do_dtors(void)
+{
+  destructor* dtor;
+
+  for (dtor = &__DTOR_END__[-1]; dtor >= __DTOR_LIST__; dtor--)
+ 420:	e0bfff17 	ldw	r2,-4(fp)
+ 424:	10bfff04 	addi	r2,r2,-4
+ 428:	e0bfff15 	stw	r2,-4(fp)
+ 42c:	e0ffff17 	ldw	r3,-4(fp)
+ 430:	00800034 	movhi	r2,0
+ 434:	10821704 	addi	r2,r2,2140
+ 438:	18bff62e 	bgeu	r3,r2,414 <_gp+0xffff75dc>
+        (*dtor) (); 
+}
+ 43c:	0001883a 	nop
+ 440:	e037883a 	mov	sp,fp
+ 444:	dfc00117 	ldw	ra,4(sp)
+ 448:	df000017 	ldw	fp,0(sp)
+ 44c:	dec00204 	addi	sp,sp,8
+ 450:	f800283a 	ret
+
+00000454 <alt_icache_flush_all>:
+/*
+ * alt_icache_flush_all() is called to flush the entire instruction cache.
+ */
+
+void alt_icache_flush_all (void)
+{
+ 454:	deffff04 	addi	sp,sp,-4
+ 458:	df000015 	stw	fp,0(sp)
+ 45c:	d839883a 	mov	fp,sp
+#if NIOS2_ICACHE_SIZE > 0
+  alt_icache_flush (0, NIOS2_ICACHE_SIZE);
+#endif
+}
+ 460:	0001883a 	nop
+ 464:	e037883a 	mov	sp,fp
+ 468:	df000017 	ldw	fp,0(sp)
+ 46c:	dec00104 	addi	sp,sp,4
+ 470:	f800283a 	ret
+
+00000474 <alt_release_fd>:
+ * File descriptors correcponding to standard in, standard out and standard 
+ * error cannont be released backed to the pool. They are always reserved.
+ */
+
+void alt_release_fd (int fd)
+{
+ 474:	defffc04 	addi	sp,sp,-16
+ 478:	dfc00315 	stw	ra,12(sp)
+ 47c:	df000215 	stw	fp,8(sp)
+ 480:	dc000115 	stw	r16,4(sp)
+ 484:	df000204 	addi	fp,sp,8
+ 488:	e13ffe15 	stw	r4,-8(fp)
+  if (fd > 2)
+ 48c:	e0bffe17 	ldw	r2,-8(fp)
+ 490:	108000d0 	cmplti	r2,r2,3
+ 494:	1000111e 	bne	r2,zero,4dc <alt_release_fd+0x68>
+  {
+    alt_fd_list[fd].fd_flags = 0;
+ 498:	04000034 	movhi	r16,0
+ 49c:	84022504 	addi	r16,r16,2196
+ 4a0:	e0bffe17 	ldw	r2,-8(fp)
+ 4a4:	01400304 	movi	r5,12
+ 4a8:	1009883a 	mov	r4,r2
+ 4ac:	00008000 	call	800 <__mulsi3>
+ 4b0:	8085883a 	add	r2,r16,r2
+ 4b4:	10800204 	addi	r2,r2,8
+ 4b8:	10000015 	stw	zero,0(r2)
+    alt_fd_list[fd].dev      = 0;
+ 4bc:	04000034 	movhi	r16,0
+ 4c0:	84022504 	addi	r16,r16,2196
+ 4c4:	e0bffe17 	ldw	r2,-8(fp)
+ 4c8:	01400304 	movi	r5,12
+ 4cc:	1009883a 	mov	r4,r2
+ 4d0:	00008000 	call	800 <__mulsi3>
+ 4d4:	8085883a 	add	r2,r16,r2
+ 4d8:	10000015 	stw	zero,0(r2)
+  }
+}
+ 4dc:	0001883a 	nop
+ 4e0:	e6ffff04 	addi	sp,fp,-4
+ 4e4:	dfc00217 	ldw	ra,8(sp)
+ 4e8:	df000117 	ldw	fp,4(sp)
+ 4ec:	dc000017 	ldw	r16,0(sp)
+ 4f0:	dec00304 	addi	sp,sp,12
+ 4f4:	f800283a 	ret
+
+000004f8 <altera_nios2_gen2_irq_init>:
+/*
+ * To initialize the internal interrupt controller, just clear the IENABLE
+ * register so that all possible IRQs are disabled.
+ */
+void altera_nios2_gen2_irq_init(void) 
+{
+ 4f8:	deffff04 	addi	sp,sp,-4
+ 4fc:	df000015 	stw	fp,0(sp)
+ 500:	d839883a 	mov	fp,sp
+    NIOS2_WRITE_IENABLE(0);
+ 504:	000170fa 	wrctl	ienable,zero
+}
+ 508:	0001883a 	nop
+ 50c:	e037883a 	mov	sp,fp
+ 510:	df000017 	ldw	fp,0(sp)
+ 514:	dec00104 	addi	sp,sp,4
+ 518:	f800283a 	ret
+
+0000051c <atexit>:
+ 51c:	200b883a 	mov	r5,r4
+ 520:	000f883a 	mov	r7,zero
+ 524:	000d883a 	mov	r6,zero
+ 528:	0009883a 	mov	r4,zero
+ 52c:	00005681 	jmpi	568 <__register_exitproc>
+
+00000530 <exit>:
+ 530:	defffe04 	addi	sp,sp,-8
+ 534:	000b883a 	mov	r5,zero
+ 538:	dc000015 	stw	r16,0(sp)
+ 53c:	dfc00115 	stw	ra,4(sp)
+ 540:	2021883a 	mov	r16,r4
+ 544:	00006800 	call	680 <__call_exitprocs>
+ 548:	00800034 	movhi	r2,0
+ 54c:	10839404 	addi	r2,r2,3664
+ 550:	11000017 	ldw	r4,0(r2)
+ 554:	20800f17 	ldw	r2,60(r4)
+ 558:	10000126 	beq	r2,zero,560 <exit+0x30>
+ 55c:	103ee83a 	callr	r2
+ 560:	8009883a 	mov	r4,r16
+ 564:	00008280 	call	828 <_exit>
+
+00000568 <__register_exitproc>:
+ 568:	defffa04 	addi	sp,sp,-24
+ 56c:	dc000315 	stw	r16,12(sp)
+ 570:	04000034 	movhi	r16,0
+ 574:	84039404 	addi	r16,r16,3664
+ 578:	80c00017 	ldw	r3,0(r16)
+ 57c:	dc400415 	stw	r17,16(sp)
+ 580:	dfc00515 	stw	ra,20(sp)
+ 584:	18805217 	ldw	r2,328(r3)
+ 588:	2023883a 	mov	r17,r4
+ 58c:	10003726 	beq	r2,zero,66c <__register_exitproc+0x104>
+ 590:	10c00117 	ldw	r3,4(r2)
+ 594:	010007c4 	movi	r4,31
+ 598:	20c00e16 	blt	r4,r3,5d4 <__register_exitproc+0x6c>
+ 59c:	1a000044 	addi	r8,r3,1
+ 5a0:	8800221e 	bne	r17,zero,62c <__register_exitproc+0xc4>
+ 5a4:	18c00084 	addi	r3,r3,2
+ 5a8:	18c7883a 	add	r3,r3,r3
+ 5ac:	18c7883a 	add	r3,r3,r3
+ 5b0:	12000115 	stw	r8,4(r2)
+ 5b4:	10c7883a 	add	r3,r2,r3
+ 5b8:	19400015 	stw	r5,0(r3)
+ 5bc:	0005883a 	mov	r2,zero
+ 5c0:	dfc00517 	ldw	ra,20(sp)
+ 5c4:	dc400417 	ldw	r17,16(sp)
+ 5c8:	dc000317 	ldw	r16,12(sp)
+ 5cc:	dec00604 	addi	sp,sp,24
+ 5d0:	f800283a 	ret
+ 5d4:	00800034 	movhi	r2,0
+ 5d8:	10800004 	addi	r2,r2,0
+ 5dc:	10002626 	beq	r2,zero,678 <__register_exitproc+0x110>
+ 5e0:	01006404 	movi	r4,400
+ 5e4:	d9400015 	stw	r5,0(sp)
+ 5e8:	d9800115 	stw	r6,4(sp)
+ 5ec:	d9c00215 	stw	r7,8(sp)
+ 5f0:	00000000 	call	0 <__alt_mem_onchip_memory2_0>
+ 5f4:	d9400017 	ldw	r5,0(sp)
+ 5f8:	d9800117 	ldw	r6,4(sp)
+ 5fc:	d9c00217 	ldw	r7,8(sp)
+ 600:	10001d26 	beq	r2,zero,678 <__register_exitproc+0x110>
+ 604:	81000017 	ldw	r4,0(r16)
+ 608:	10000115 	stw	zero,4(r2)
+ 60c:	02000044 	movi	r8,1
+ 610:	22405217 	ldw	r9,328(r4)
+ 614:	0007883a 	mov	r3,zero
+ 618:	12400015 	stw	r9,0(r2)
+ 61c:	20805215 	stw	r2,328(r4)
+ 620:	10006215 	stw	zero,392(r2)
+ 624:	10006315 	stw	zero,396(r2)
+ 628:	883fde26 	beq	r17,zero,5a4 <_gp+0xffff776c>
+ 62c:	18c9883a 	add	r4,r3,r3
+ 630:	2109883a 	add	r4,r4,r4
+ 634:	1109883a 	add	r4,r2,r4
+ 638:	21802215 	stw	r6,136(r4)
+ 63c:	01800044 	movi	r6,1
+ 640:	12406217 	ldw	r9,392(r2)
+ 644:	30cc983a 	sll	r6,r6,r3
+ 648:	4992b03a 	or	r9,r9,r6
+ 64c:	12406215 	stw	r9,392(r2)
+ 650:	21c04215 	stw	r7,264(r4)
+ 654:	01000084 	movi	r4,2
+ 658:	893fd21e 	bne	r17,r4,5a4 <_gp+0xffff776c>
+ 65c:	11006317 	ldw	r4,396(r2)
+ 660:	218cb03a 	or	r6,r4,r6
+ 664:	11806315 	stw	r6,396(r2)
+ 668:	003fce06 	br	5a4 <_gp+0xffff776c>
+ 66c:	18805304 	addi	r2,r3,332
+ 670:	18805215 	stw	r2,328(r3)
+ 674:	003fc606 	br	590 <_gp+0xffff7758>
+ 678:	00bfffc4 	movi	r2,-1
+ 67c:	003fd006 	br	5c0 <_gp+0xffff7788>
+
+00000680 <__call_exitprocs>:
+ 680:	defff504 	addi	sp,sp,-44
+ 684:	df000915 	stw	fp,36(sp)
+ 688:	dd400615 	stw	r21,24(sp)
+ 68c:	dc800315 	stw	r18,12(sp)
+ 690:	dfc00a15 	stw	ra,40(sp)
+ 694:	ddc00815 	stw	r23,32(sp)
+ 698:	dd800715 	stw	r22,28(sp)
+ 69c:	dd000515 	stw	r20,20(sp)
+ 6a0:	dcc00415 	stw	r19,16(sp)
+ 6a4:	dc400215 	stw	r17,8(sp)
+ 6a8:	dc000115 	stw	r16,4(sp)
+ 6ac:	d9000015 	stw	r4,0(sp)
+ 6b0:	2839883a 	mov	fp,r5
+ 6b4:	04800044 	movi	r18,1
+ 6b8:	057fffc4 	movi	r21,-1
+ 6bc:	00800034 	movhi	r2,0
+ 6c0:	10839404 	addi	r2,r2,3664
+ 6c4:	12000017 	ldw	r8,0(r2)
+ 6c8:	45005217 	ldw	r20,328(r8)
+ 6cc:	44c05204 	addi	r19,r8,328
+ 6d0:	a0001c26 	beq	r20,zero,744 <__call_exitprocs+0xc4>
+ 6d4:	a0800117 	ldw	r2,4(r20)
+ 6d8:	15ffffc4 	addi	r23,r2,-1
+ 6dc:	b8000d16 	blt	r23,zero,714 <__call_exitprocs+0x94>
+ 6e0:	14000044 	addi	r16,r2,1
+ 6e4:	8421883a 	add	r16,r16,r16
+ 6e8:	8421883a 	add	r16,r16,r16
+ 6ec:	84402004 	addi	r17,r16,128
+ 6f0:	a463883a 	add	r17,r20,r17
+ 6f4:	a421883a 	add	r16,r20,r16
+ 6f8:	e0001e26 	beq	fp,zero,774 <__call_exitprocs+0xf4>
+ 6fc:	80804017 	ldw	r2,256(r16)
+ 700:	e0801c26 	beq	fp,r2,774 <__call_exitprocs+0xf4>
+ 704:	bdffffc4 	addi	r23,r23,-1
+ 708:	843fff04 	addi	r16,r16,-4
+ 70c:	8c7fff04 	addi	r17,r17,-4
+ 710:	bd7ff91e 	bne	r23,r21,6f8 <_gp+0xffff78c0>
+ 714:	00800034 	movhi	r2,0
+ 718:	10800004 	addi	r2,r2,0
+ 71c:	10000926 	beq	r2,zero,744 <__call_exitprocs+0xc4>
+ 720:	a0800117 	ldw	r2,4(r20)
+ 724:	1000301e 	bne	r2,zero,7e8 <__call_exitprocs+0x168>
+ 728:	a0800017 	ldw	r2,0(r20)
+ 72c:	10003226 	beq	r2,zero,7f8 <__call_exitprocs+0x178>
+ 730:	a009883a 	mov	r4,r20
+ 734:	98800015 	stw	r2,0(r19)
+ 738:	00000000 	call	0 <__alt_mem_onchip_memory2_0>
+ 73c:	9d000017 	ldw	r20,0(r19)
+ 740:	a03fe41e 	bne	r20,zero,6d4 <_gp+0xffff789c>
+ 744:	dfc00a17 	ldw	ra,40(sp)
+ 748:	df000917 	ldw	fp,36(sp)
+ 74c:	ddc00817 	ldw	r23,32(sp)
+ 750:	dd800717 	ldw	r22,28(sp)
+ 754:	dd400617 	ldw	r21,24(sp)
+ 758:	dd000517 	ldw	r20,20(sp)
+ 75c:	dcc00417 	ldw	r19,16(sp)
+ 760:	dc800317 	ldw	r18,12(sp)
+ 764:	dc400217 	ldw	r17,8(sp)
+ 768:	dc000117 	ldw	r16,4(sp)
+ 76c:	dec00b04 	addi	sp,sp,44
+ 770:	f800283a 	ret
+ 774:	a0800117 	ldw	r2,4(r20)
+ 778:	80c00017 	ldw	r3,0(r16)
+ 77c:	10bfffc4 	addi	r2,r2,-1
+ 780:	15c01426 	beq	r2,r23,7d4 <__call_exitprocs+0x154>
+ 784:	80000015 	stw	zero,0(r16)
+ 788:	183fde26 	beq	r3,zero,704 <_gp+0xffff78cc>
+ 78c:	95c8983a 	sll	r4,r18,r23
+ 790:	a0806217 	ldw	r2,392(r20)
+ 794:	a5800117 	ldw	r22,4(r20)
+ 798:	2084703a 	and	r2,r4,r2
+ 79c:	10000b26 	beq	r2,zero,7cc <__call_exitprocs+0x14c>
+ 7a0:	a0806317 	ldw	r2,396(r20)
+ 7a4:	2088703a 	and	r4,r4,r2
+ 7a8:	20000c1e 	bne	r4,zero,7dc <__call_exitprocs+0x15c>
+ 7ac:	89400017 	ldw	r5,0(r17)
+ 7b0:	d9000017 	ldw	r4,0(sp)
+ 7b4:	183ee83a 	callr	r3
+ 7b8:	a0800117 	ldw	r2,4(r20)
+ 7bc:	15bfbf1e 	bne	r2,r22,6bc <_gp+0xffff7884>
+ 7c0:	98800017 	ldw	r2,0(r19)
+ 7c4:	153fcf26 	beq	r2,r20,704 <_gp+0xffff78cc>
+ 7c8:	003fbc06 	br	6bc <_gp+0xffff7884>
+ 7cc:	183ee83a 	callr	r3
+ 7d0:	003ff906 	br	7b8 <_gp+0xffff7980>
+ 7d4:	a5c00115 	stw	r23,4(r20)
+ 7d8:	003feb06 	br	788 <_gp+0xffff7950>
+ 7dc:	89000017 	ldw	r4,0(r17)
+ 7e0:	183ee83a 	callr	r3
+ 7e4:	003ff406 	br	7b8 <_gp+0xffff7980>
+ 7e8:	a0800017 	ldw	r2,0(r20)
+ 7ec:	a027883a 	mov	r19,r20
+ 7f0:	1029883a 	mov	r20,r2
+ 7f4:	003fb606 	br	6d0 <_gp+0xffff7898>
+ 7f8:	0005883a 	mov	r2,zero
+ 7fc:	003ffb06 	br	7ec <_gp+0xffff79b4>
+
+00000800 <__mulsi3>:
+ 800:	0005883a 	mov	r2,zero
+ 804:	20000726 	beq	r4,zero,824 <__mulsi3+0x24>
+ 808:	20c0004c 	andi	r3,r4,1
+ 80c:	2008d07a 	srli	r4,r4,1
+ 810:	18000126 	beq	r3,zero,818 <__mulsi3+0x18>
+ 814:	1145883a 	add	r2,r2,r5
+ 818:	294b883a 	add	r5,r5,r5
+ 81c:	203ffa1e 	bne	r4,zero,808 <_gp+0xffff79d0>
+ 820:	f800283a 	ret
+ 824:	f800283a 	ret
+
+00000828 <_exit>:
+ *
+ * ALT_EXIT is mapped onto the _exit() system call in alt_syscall.h
+ */
+
+void ALT_EXIT (int exit_code)
+{
+ 828:	defffd04 	addi	sp,sp,-12
+ 82c:	df000215 	stw	fp,8(sp)
+ 830:	df000204 	addi	fp,sp,8
+ 834:	e13fff15 	stw	r4,-4(fp)
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Entering _exit() function.\r\n");
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Exit code from main was %d.\r\n",exit_code);
+  /* Stop all other threads */
+
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Calling ALT_OS_STOP().\r\n");
+  ALT_OS_STOP();
+ 838:	0001883a 	nop
+ 83c:	e0bfff17 	ldw	r2,-4(fp)
+ 840:	e0bffe15 	stw	r2,-8(fp)
+/*
+ * Routine called on exit.
+ */
+static ALT_INLINE ALT_ALWAYS_INLINE void alt_sim_halt(int exit_code)
+{
+  register int r2 asm ("r2") = exit_code;
+ 844:	e0bffe17 	ldw	r2,-8(fp)
+  __asm__ volatile ("\n0:\n\taddi %0,%0, -1\n\tbgt %0,zero,0b" : : "r" (ALT_CPU_FREQ/100) ); /* Delay for >30ms */
+
+  __asm__ volatile ("break 2" : : "r"(r2), "r"(r3) ALT_GMON_DATA );
+
+#else /* !DEBUG_STUB */
+  if (r2) {
+ 848:	10000226 	beq	r2,zero,854 <_exit+0x2c>
+    ALT_SIM_FAIL();
+ 84c:	002af070 	cmpltui	zero,zero,43969
+ 850:	00000106 	br	858 <_exit+0x30>
+  } else {
+    ALT_SIM_PASS();
+ 854:	002af0b0 	cmpltui	zero,zero,43970
+  ALT_SIM_HALT(exit_code);
+
+  /* spin forever, since there's no where to go back to */
+
+  ALT_LOG_PRINT_BOOT("[alt_exit.c] Spinning forever.\r\n");
+  while (1);
+ 858:	003fff06 	br	858 <_gp+0xffff7a20>
