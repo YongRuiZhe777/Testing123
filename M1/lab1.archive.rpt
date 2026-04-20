@@ -1,0 +1,244 @@
+Archive Project report for lab1
+Mon Apr 20 14:01:05 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Archive Project Summary
+  3. Archive Project Messages
+  4. Files Archived
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++----------------------------------------------------------------+
+; Archive Project Summary                                        ;
++------------------------+---------------------------------------+
+; Archive Project Status ; Successful - Mon Apr 20 14:01:05 2026 ;
+; Revision Name          ; lab1                                  ;
+; Top-level Entity Name  ; lab1                                  ;
+; Family                 ; MAX 10                                ;
++------------------------+---------------------------------------+
+
+
++--------------------------+
+; Archive Project Messages ;
++--------------------------+
+Info: File Set 'Source control' contains:
+    Info: Project source and settings files
+    Info: Automatically detected source files
+Warning: Hierarchical Platform Designer systems and custom IP components(_hw.tcl and associated files) are not archived by the Quartus Archiver
+Info: Archive will store files relative to the closest common parent directory
+Info (13213): Using common directory C:/Users/yongr/Documents/ECE3073/nios/Lab1/
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated archive 'C:/Users/yongr/Documents/ECE3073/nios/Lab1/vgaControllerArchive.qar'
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated report 'lab1.archive.rpt'
+Info (23030): Evaluation of Tcl script c:/intelfpga_lite/18.1/quartus/common/tcl/apps/qpm/qar.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4860 megabytes
+    Info: Processing ended: Mon Apr 20 14:01:05 2026
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:03
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Files Archived                                                                                              ;
++-------------------------------------------------------------------------------------------------------------+
+; File Name                                                                                                   ;
++-------------------------------------------------------------------------------------------------------------+
+; c:/intelfpga_lite/18.1/quartus/bin64/assignment_defaults.qdf                                                ;
+; lab1.bdf                                                                                                    ;
+; lab1.qpf                                                                                                    ;
+; lab1.qsf                                                                                                    ;
+; lab1part1.sopcinfo                                                                                          ;
+; lab1part2.sopcinfo                                                                                          ;
+; lab3.sopcinfo                                                                                               ;
+; lab4.sopcinfo                                                                                               ;
+; lab5.qsys                                                                                                   ;
+; lab5.sopcinfo                                                                                               ;
+; lab5/lab5.bsf                                                                                               ;
+; lab5/lab5.cmp                                                                                               ;
+; lab5/lab5.html                                                                                              ;
+; lab5/lab5.xml                                                                                               ;
+; lab5/lab5_bb.v                                                                                              ;
+; lab5/lab5_generation.rpt                                                                                    ;
+; lab5/lab5_generation_previous.rpt                                                                           ;
+; lab5/lab5_inst.v                                                                                            ;
+; lab5/lab5_inst.vhd                                                                                          ;
+; lab5/synthesis/lab5.debuginfo                                                                               ;
+; lab5/synthesis/lab5.qip                                                                                     ;
+; lab5/synthesis/lab5.regmap                                                                                  ;
+; lab5/synthesis/lab5.v                                                                                       ;
+; lab5/synthesis/submodules/altera_avalon_sc_fifo.v                                                           ;
+; lab5/synthesis/submodules/altera_avalon_st_pipeline_base.v                                                  ;
+; lab5/synthesis/submodules/altera_avalon_st_pipeline_stage.sv                                                ;
+; lab5/synthesis/submodules/altera_default_burst_converter.sv                                                 ;
+; lab5/synthesis/submodules/altera_incr_burst_converter.sv                                                    ;
+; lab5/synthesis/submodules/altera_merlin_address_alignment.sv                                                ;
+; lab5/synthesis/submodules/altera_merlin_arbitrator.sv                                                       ;
+; lab5/synthesis/submodules/altera_merlin_burst_adapter.sv                                                    ;
+; lab5/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv                                               ;
+; lab5/synthesis/submodules/altera_merlin_burst_adapter_new.sv                                                ;
+; lab5/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv                                             ;
+; lab5/synthesis/submodules/altera_merlin_burst_uncompressor.sv                                               ;
+; lab5/synthesis/submodules/altera_merlin_master_agent.sv                                                     ;
+; lab5/synthesis/submodules/altera_merlin_master_translator.sv                                                ;
+; lab5/synthesis/submodules/altera_merlin_slave_agent.sv                                                      ;
+; lab5/synthesis/submodules/altera_merlin_slave_translator.sv                                                 ;
+; lab5/synthesis/submodules/altera_merlin_width_adapter.sv                                                    ;
+; lab5/synthesis/submodules/altera_reset_controller.sdc                                                       ;
+; lab5/synthesis/submodules/altera_reset_controller.v                                                         ;
+; lab5/synthesis/submodules/altera_reset_synchronizer.v                                                       ;
+; lab5/synthesis/submodules/altera_wrap_burst_converter.sv                                                    ;
+; lab5/synthesis/submodules/lab5_irq_mapper.sv                                                                ;
+; lab5/synthesis/submodules/lab5_jtag_uart_0.v                                                                ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0.v                                                          ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_avalon_st_adapter.v                                        ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_avalon_st_adapter_004.v                                    ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv                   ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv                       ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_cmd_demux.sv                                               ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_cmd_demux_001.sv                                           ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_cmd_mux.sv                                                 ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_cmd_mux_003.sv                                             ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_router.sv                                                  ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_router_001.sv                                              ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_router_002.sv                                              ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_router_005.sv                                              ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_router_006.sv                                              ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_rsp_demux.sv                                               ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_rsp_demux_003.sv                                           ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_rsp_mux.sv                                                 ;
+; lab5/synthesis/submodules/lab5_mm_interconnect_0_rsp_mux_001.sv                                             ;
+; lab5/synthesis/submodules/lab5_new_sdram_controller_0.v                                                     ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0.v                                                               ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu.sdc                                                         ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu.v                                                           ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_debug_slave_sysclk.v                                        ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_debug_slave_tck.v                                           ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_debug_slave_wrapper.v                                       ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_ociram_default_contents.mif                                 ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_rf_ram_a.mif                                                ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_rf_ram_b.mif                                                ;
+; lab5/synthesis/submodules/lab5_nios2_gen2_0_cpu_test_bench.v                                                ;
+; lab5/synthesis/submodules/lab5_onchip_memory2_0.v                                                           ;
+; lab5/synthesis/submodules/lab5_pio_0.v                                                                      ;
+; lab5/synthesis/submodules/lab5_pio_1.v                                                                      ;
+; lab5/synthesis/submodules/lab5_pio_2.v                                                                      ;
+; lab5/synthesis/submodules/lab5_pio_3.v                                                                      ;
+; lab5/synthesis/submodules/lab5_pio_5.v                                                                      ;
+; lab5/synthesis/submodules/lab5_uart_0.v                                                                     ;
+; lpmcounter.bsf                                                                                              ;
+; lpmcounter.qip                                                                                              ;
+; lpmcounter.v                                                                                                ;
+; lpmcounter_bb.v                                                                                             ;
+; Verilog1.v                                                                                                  ;
+; vgaController.qsys                                                                                          ;
+; vgaController.sopcinfo                                                                                      ;
+; vgaController/synthesis/submodules/altera_avalon_sc_fifo.v                                                  ;
+; vgaController/synthesis/submodules/altera_avalon_st_pipeline_base.v                                         ;
+; vgaController/synthesis/submodules/altera_avalon_st_pipeline_stage.sv                                       ;
+; vgaController/synthesis/submodules/altera_default_burst_converter.sv                                        ;
+; vgaController/synthesis/submodules/altera_incr_burst_converter.sv                                           ;
+; vgaController/synthesis/submodules/altera_merlin_address_alignment.sv                                       ;
+; vgaController/synthesis/submodules/altera_merlin_arbitrator.sv                                              ;
+; vgaController/synthesis/submodules/altera_merlin_burst_adapter.sv                                           ;
+; vgaController/synthesis/submodules/altera_merlin_burst_adapter_13_1.sv                                      ;
+; vgaController/synthesis/submodules/altera_merlin_burst_adapter_new.sv                                       ;
+; vgaController/synthesis/submodules/altera_merlin_burst_adapter_uncmpr.sv                                    ;
+; vgaController/synthesis/submodules/altera_merlin_burst_uncompressor.sv                                      ;
+; vgaController/synthesis/submodules/altera_merlin_master_agent.sv                                            ;
+; vgaController/synthesis/submodules/altera_merlin_master_translator.sv                                       ;
+; vgaController/synthesis/submodules/altera_merlin_slave_agent.sv                                             ;
+; vgaController/synthesis/submodules/altera_merlin_slave_translator.sv                                        ;
+; vgaController/synthesis/submodules/altera_merlin_width_adapter.sv                                           ;
+; vgaController/synthesis/submodules/altera_reset_controller.sdc                                              ;
+; vgaController/synthesis/submodules/altera_reset_controller.v                                                ;
+; vgaController/synthesis/submodules/altera_reset_synchronizer.v                                              ;
+; vgaController/synthesis/submodules/altera_up_avalon_video_vga_timing.v                                      ;
+; vgaController/synthesis/submodules/altera_wrap_burst_converter.sv                                           ;
+; vgaController/synthesis/submodules/vgaController_irq_mapper.sv                                              ;
+; vgaController/synthesis/submodules/vgaController_jtag_uart_0.v                                              ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0.v                                        ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_avalon_st_adapter.v                      ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_avalon_st_adapter_004.v                  ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_avalon_st_adapter_004_error_adapter_0.sv ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_avalon_st_adapter_error_adapter_0.sv     ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_cmd_demux.sv                             ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_cmd_demux_001.sv                         ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_cmd_mux.sv                               ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_cmd_mux_003.sv                           ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_router.sv                                ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_router_001.sv                            ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_router_002.sv                            ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_router_005.sv                            ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_router_006.sv                            ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_rsp_demux.sv                             ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_rsp_demux_003.sv                         ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_rsp_mux.sv                               ;
+; vgaController/synthesis/submodules/vgaController_mm_interconnect_0_rsp_mux_001.sv                           ;
+; vgaController/synthesis/submodules/vgaController_new_sdram_controller_0.v                                   ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0.v                                             ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu.sdc                                       ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu.v                                         ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_debug_slave_sysclk.v                      ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_debug_slave_tck.v                         ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_debug_slave_wrapper.v                     ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_ociram_default_contents.mif               ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_rf_ram_a.mif                              ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_rf_ram_b.mif                              ;
+; vgaController/synthesis/submodules/vgaController_nios2_gen2_0_cpu_test_bench.v                              ;
+; vgaController/synthesis/submodules/vgaController_onchip_memory2_0.v                                         ;
+; vgaController/synthesis/submodules/vgaController_pio_0.v                                                    ;
+; vgaController/synthesis/submodules/vgaController_pio_1.v                                                    ;
+; vgaController/synthesis/submodules/vgaController_pio_2.v                                                    ;
+; vgaController/synthesis/submodules/vgaController_pio_3.v                                                    ;
+; vgaController/synthesis/submodules/vgaController_pio_5.v                                                    ;
+; vgaController/synthesis/submodules/vgaController_uart_0.v                                                   ;
+; vgaController/synthesis/submodules/vgaController_vga.v                                                      ;
+; vgaController/synthesis/submodules/vgaController_VGA_output.v                                               ;
+; vgaController/synthesis/vgaController.debuginfo                                                             ;
+; vgaController/synthesis/vgaController.qip                                                                   ;
+; vgaController/synthesis/vgaController.regmap                                                                ;
+; vgaController/synthesis/vgaController.v                                                                     ;
+; vgaController/vgaController.bsf                                                                             ;
+; vgaController/vgaController.cmp                                                                             ;
+; vgaController/vgaController.html                                                                            ;
+; vgaController/vgaController.xml                                                                             ;
+; vgaController/vgaController_bb.v                                                                            ;
+; vgaController/vgaController_generation.rpt                                                                  ;
+; vgaController/vgaController_generation_previous.rpt                                                         ;
+; vgaController/vgaController_inst.v                                                                          ;
+; vgaController/vgaController_inst.vhd                                                                        ;
+; Week3PLL.bsf                                                                                                ;
+; Week3PLL.ppf                                                                                                ;
+; Week3PLL.qip                                                                                                ;
+; Week3PLL.v                                                                                                  ;
+; Week3PLL_bb.v                                                                                               ;
++-------------------------------------------------------------------------------------------------------------+
+
+
